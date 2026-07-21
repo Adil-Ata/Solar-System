@@ -1,6 +1,6 @@
 # 🪐 Solar Explorer
 
-**An entire interactive solar system, built with nothing but HTML & CSS — no JavaScript.**
+**An entire interactive solar system, built with nothing but HTML & CSS, with no JavaScript.**
 
 Click through all 8 planets and Pluto to watch the camera glide between them in 3D, complete with animated orbits, rotating textures, moons, and real facts about each world.
 
@@ -19,40 +19,40 @@ Click through all 8 planets and Pluto to watch the camera glide between them in 
 
 ## ✨ Features
 
-- 🌍 **All 9 worlds** — Mercury through Neptune, plus Pluto — each with its own texture, color theme, and orbit
-- 🌙 **Moons in orbit** — Earth's Moon, Mars' Deimos & Phobos, Jupiter's Galilean moons, Saturn's Titan, and more, all animating around their parent planet
-- 🎛️ **Pure CSS navigation** — planet switching, the 3D camera fly-through, and info panels are all powered by `:checked` radio inputs and sibling selectors — zero JavaScript
-- 📖 **Fact panels** — click "Read More" on any planet for a deep-dive: distance, discovery history, and fun facts
-- 📱 **Mobile responsive** — the scene, side menu, and reading panel adapt down to phone-sized screens
+- 🌍 **All 9 worlds:** Mercury through Neptune, plus Pluto, each with its own texture, color theme, and orbit
+- 🌙 **Moons in orbit:** Earth's Moon, Mars' Deimos and Phobos, Jupiter's Galilean moons, Saturn's Titan, and more, all animating around their parent planet
+- 🎛️ **Pure CSS navigation:** Planet switching, the 3D camera fly-through, and info panels are all powered by `:checked` radio inputs and sibling selectors, with zero JavaScript
+- 📖 **Fact panels:** Click "Read More" on any planet for a deep dive into distance, discovery history, and fun facts
+- 📱 **Mobile responsive:** The scene, side menu, and reading panel adapt down to phone-sized screens
 
 ## 🛠️ Tech Stack
 
 | Tool | Purpose |
 |---|---|
-| HTML5 | Structure & content |
-| CSS3 | 3D transforms, animations, layout |
-| Sass (SCSS) | Source styles — compiles down to `style.css` |
+| HTML5 | Structure and content |
+| CSS3 | 3D transforms, animations, and layout |
+| Sass (SCSS) | Source styles that compile down to `style.css` |
 | Font Awesome | Icons |
 
 ## 🚀 Running Locally
 
-No build step is required to view the site — `style.css` is already compiled and checked in.
+No build step is required to view the site. `style.css` is already compiled and checked in.
 
 ```bash
 git clone https://github.com/Adil-Ata/Solar-System.git
 cd Solar-System
 ```
 
-Then just open `template.html` in your browser, or serve it locally:
+Then open `template.html` in your browser, or serve it locally:
 
 ```bash
-# using Python
+# Using Python
 python -m http.server 5500
 
-# or using VS Code's Live Server extension
+# Or use VS Code's Live Server extension
 ```
 
-If you want to edit `style.scss` instead of hand-editing the compiled CSS, compile it with Dart Sass:
+To edit `style.scss` instead of manually editing the compiled CSS, compile it with Dart Sass:
 
 ```bash
 npm install -g sass
@@ -61,26 +61,27 @@ sass style.scss style.css --watch
 
 ## 📁 Project Structure
 
-```
+```text
 Solar-System/
-├── template.html    # Main page — markup for every planet, moon & info panel
-├── style.scss       # Source styles (Sass)
-├── style.css        # Compiled styles actually loaded by template.html
-├── template.haml    # Alternate Haml version of the markup (reference only)
+├── template.html    # Main page, markup for every planet, moon, and info panel
+├── style.scss       # Source styles written in Sass
+├── style.css        # Compiled styles loaded by template.html
+├── template.haml    # Alternate Haml version of the markup for reference
+├── LICENSE
 └── README.md
 ```
 
 ## 🗺️ Roadmap
 
 - [ ] Self-host planet textures instead of linking third-party image URLs
-- [ ] Add a light/dark theme toggle
-- [ ] Keyboard navigation (arrow keys between planets)
+- [ ] Add a light and dark theme toggle
+- [ ] Add keyboard navigation using arrow keys between planets
 
 ## 🙌 Credits
 
 Made with ❤️ by **Adil Ata**
 
-Planet fact-sheet content adapted from public astronomy references (NASA, IAU). Planet/moon textures courtesy of [Solar System Scope](https://www.solarsystemscope.com/textures/) and NASA imagery.
+Planet fact-sheet content was adapted from public astronomy references such as NASA and IAU. Planet and moon textures are courtesy of [Solar System Scope](https://www.solarsystemscope.com/textures/) and NASA imagery.
 
 ## 📄 License
 
